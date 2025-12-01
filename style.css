@@ -1,0 +1,81 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.counter-box {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px 50px;
+  border-radius: 15px;
+  margin: 20px 0;
+  display: inline-block;
+}
+
+#counterLabel {
+  font-size: 4rem;
+  font-weight: 600;
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 12px 25px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: 600;
+}
+
+.increase {
+  background: #4caf50;
+}
+
+.increase:hover {
+  background: #45a049;
+}
+
+.decrease {
+  background: #f44336;
+}
+
+.decrease:hover {
+  background: #d7382d;
+}
+
+.reset {
+  background: #ff9800;
+}
+
+.reset:hover {
+  background: #e68900;
+}
